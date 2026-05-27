@@ -1,0 +1,6 @@
+Werk,Material,Menge,Einheit,Buchungsdatum,Belegnummer,Lieferant,Kostenart
+DE01,Diesel,12500.5,L,15.01.2025,4900123456,Shell Energy DE,stationary_combustion
+DE02,Heizöl Extra leicht,8200,L,20.01.2025,4900123457,TotalEnergies,stationary_combustion
+,Propangas,450,kg,22.01.2025,4900123458,Air Liquide,stationary_combustion
+DE01,Strom Notstromaggregat,999999,L,25.01.2025,4900123459,Local Supplier,stationary_combustion
+DE03,Erdgas,120,t,28.01.2025,4900123460,Wingas,burned_fuel

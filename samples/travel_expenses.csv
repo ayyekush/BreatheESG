@@ -1,0 +1,7 @@
+Employee Name,Trip ID,Expense Type,Amount,Currency,Distance,Distance Unit,Departure City,Arrival City,Transaction Date,Vendor
+Anna Schmidt,TRP-2024-101,Airfare,485.50,EUR,,,Frankfurt,London,2024-01-12,Lufthansa
+Anna Schmidt,TRP-2024-101,Airfare,512.00,EUR,,,London,Frankfurt,2024-01-15,British Airways
+Tom Weber,TRP-2024-102,Rail,89.90,EUR,,,Munich,Berlin,2024-01-18,Deutsche Bahn
+Tom Weber,TRP-2024-103,Mileage,,EUR,320,km,Munich,Stuttgart,2024-01-20,
+Lisa Chen,TRP-2024-104,Hotel,15000,EUR,,,Paris,Paris,2024-01-22,Marriott
+Lisa Chen,TRP-2024-105,Airfare,,EUR,,,Berlin,,2024-01-25,EasyJet

@@ -1,0 +1,6 @@
+Employee,Trip Date,Mode,Distance,Distance Unit,Origin,Destination,Amount,Department
+Anna Schmidt,2025-01-08,Flight,420,mi,Frankfurt,London,892.40,Finance
+Jonas Weber,2025-01-12,Rail,310,km,Berlin,Munich,89.00,Operations
+Maria Lopez,2025-01-15,Car,180,mi,Stuttgart,Paris,245.00,Sales
+Tom Brown,,Taxi,12,mi,Hotel,Client Site,45.00,Marketing
+Elena Rossi,2025-01-20,Flight,99999,mi,Rome,New York,2400.00,Executive
